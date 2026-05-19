@@ -1,10 +1,10 @@
-# (GameTitle.png)
+# [![](READMEAssets/game-title.png)](https://github.com/Ben132231/Flashlight-Test)
 
 [![Godot Recreation Version](READMEAssets/godot-version-button.png)](https://github.com/Ben132231/Flashlight-Test)
 
 This is the open source project of Flashlight-Test. This is a test project I made back in 2023.
 
-There are two branches
+There are two branches.
 
 Build-2 : The second version. (This one has more and is the same as the Godot Recreation)
 
@@ -25,4 +25,4 @@ The project uses XR, Gorilla Locomotion and Android. You'll have to figure out h
 This project is under CC0 1.0 Universal. (https://creativecommons.org/publicdomain/zero/1.0/)
 
 #
-![https://ben132231.itch.io/](READMEAssets/Ben132231s-Games-Logo.png)
+[![Ben132231's Games](READMEAssets/ben132231s-games-logo.png)](https://ben132231.itch.io/)
